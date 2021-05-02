@@ -1,29 +1,33 @@
-Welcome to the EasySwiftArc wiki!
+# Welcome to the EasySwiftArc wiki!
 
 ## Table of content:
 
-1. Classic iOS UIKit app
-1.1 * MVC
+### 1. Classic iOS UIKit app ###
 
-1.2 * MVP
+1.1.  MVC
 
-1.3 * MVVM
+1.2.  MVP
 
-1.4 * Viper
+1.3.  MVVM
 
-1.5 * Clean Swift
+1.4.  Viper
 
-1.6 * MVI
+1.5.  Clean Swift
 
-2. SwiftUI patterns 
-2.1 * MVVM
+1.6. MVI
 
-2.2 * MVI
+### 2. SwiftUI patterns ###
 
-2.3 * MVP
+2.1. MVVM
 
-2.4 * MVC
+2.2. MVI
 
-2.5 * Clean Swift
+2.3. MVP
+
+2.4. MVC
+
+2.5. Clean Swift
+***
+
 
 
