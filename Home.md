@@ -4,7 +4,7 @@
 
 ### 1. Classic iOS UIKit app ###
 
-1.1.  MVC
+1.1.  [MVC](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVC-in-classic-iOS-app)
 
 1.2.  MVP
 
