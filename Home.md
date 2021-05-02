@@ -18,15 +18,15 @@
 
 ### 2. SwiftUI patterns ###
 
-2.1. MVVM
+2.1. [MVVM](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVVM-in-SwiftUI)
 
-2.2. MVI
+2.2. [MVI](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVI-in-SwiftUI)
 
-2.3. MVP
+2.3. [MVP](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVP-in-SwiftUI)
 
-2.4. MVC
+2.4. [MVC](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVVM-in-SwiftUI)
 
-2.5. Clean Swift/Viper
+2.5. [Clean Swift/Viper](https://github.com/anioutkazharkova/easy-swift-arc/wiki/CleanSwift-Viper-in-SwiftUI)
 ***
 
 
