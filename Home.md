@@ -12,7 +12,7 @@
 
 1.4.  [Viper](https://github.com/anioutkazharkova/easy-swift-arc/wiki/Viper)
 
-1.5.  [Clean Swift](https://github.com/anioutkazharkova/easy-swift-arc/wiki/clean-swift)
+1.5.  [Clean Swift](https://github.com/anioutkazharkova/easy-swift-arc/wiki/Clean-Swift)
 
 1.6.  [MVI](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVI-in-classic-iOS-app)
 
