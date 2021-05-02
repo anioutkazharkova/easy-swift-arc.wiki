@@ -26,7 +26,7 @@
 
 2.4. [MVC](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVVM-in-SwiftUI)
 
-2.5. [Clean Swift/Viper](https://github.com/anioutkazharkova/easy-swift-arc/wiki/CleanSwift-Viper-in-SwiftUI)
+2.5. [Clean Swift/Viper](https://github.com/anioutkazharkova/easy-swift-arc/wiki/Clean-Swift-Viper-in-SwiftUI)
 ***
 
 
