@@ -6,7 +6,7 @@
 
 1.1.  [MVC](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVC-in-classic-iOS-app)
 
-1.2.  MVP
+1.2.  [MVP](https://github.com/anioutkazharkova/easy-swift-arc/wiki/MVP-in-classic-iOS-app)
 
 1.3.  MVVM
 
